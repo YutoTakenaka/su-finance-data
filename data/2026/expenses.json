@@ -1762,10 +1762,32 @@
     "status": "unsettled",
     "settled_date": null,
     "note": "",
-    "receipts": [],
+    "receipts": [
+      {
+        "name": "1795940639201_60bda6.jpg",
+        "original": "11.jpg",
+        "content_type": "image/jpeg",
+        "size": 188963,
+        "uploaded_at": "2026-11-29T17:23:59+09:00"
+      },
+      {
+        "name": "1795940639201_f0e927.jpg",
+        "original": "12.jpg",
+        "content_type": "image/jpeg",
+        "size": 195165,
+        "uploaded_at": "2026-11-29T17:23:59+09:00"
+      },
+      {
+        "name": "1795940639202_5e4f5e.jpg",
+        "original": "13.jpg",
+        "content_type": "image/jpeg",
+        "size": 136212,
+        "uploaded_at": "2026-11-29T17:23:59+09:00"
+      }
+    ],
     "created_role": "admin",
     "deleted": false,
     "created_at": "2026-11-29T17:23:43+09:00",
-    "updated_at": "2026-11-29T17:23:43+09:00"
+    "updated_at": "2026-11-29T17:23:59+09:00"
   }
 ]
