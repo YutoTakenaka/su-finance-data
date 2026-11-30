@@ -1818,10 +1818,18 @@
     "status": "unsettled",
     "settled_date": null,
     "note": "",
-    "receipts": [],
+    "receipts": [
+      {
+        "name": "1796008301580_f18ccc.heic",
+        "original": "IMG_9039.HEIC",
+        "content_type": "image/heic",
+        "size": 1610014,
+        "uploaded_at": "2026-11-30T12:11:41+09:00"
+      }
+    ],
     "created_role": "member",
     "deleted": false,
     "created_at": "2026-11-30T12:11:25+09:00",
-    "updated_at": "2026-11-30T12:11:25+09:00"
+    "updated_at": "2026-11-30T12:11:41+09:00"
   }
 ]
