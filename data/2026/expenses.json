@@ -1969,11 +1969,19 @@
     "status": "unsettled",
     "settled_date": null,
     "note": "",
-    "receipts": [],
+    "receipts": [
+      {
+        "name": "1796105461802_91efde.jpg",
+        "original": "image.jpg",
+        "content_type": "image/jpeg",
+        "size": 2649962,
+        "uploaded_at": "2026-12-01T15:11:01+09:00"
+      }
+    ],
     "created_role": "member",
     "deleted": false,
     "created_at": "2026-12-01T14:48:31+09:00",
-    "updated_at": "2026-12-01T14:51:24+09:00"
+    "updated_at": "2026-12-01T15:11:01+09:00"
   },
   {
     "id": "exp_20261127_003",
