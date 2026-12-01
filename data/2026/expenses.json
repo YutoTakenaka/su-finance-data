@@ -2083,5 +2083,22 @@
     "deleted": false,
     "created_at": "2026-12-01T20:23:36+09:00",
     "updated_at": "2026-12-01T20:23:36+09:00"
+  },
+  {
+    "id": "exp_20261128_003",
+    "date": "2026-11-28",
+    "month": "2026/11",
+    "event": "11月修学旅行",
+    "payer": "たに",
+    "description": "胃腸薬",
+    "amount": 1664,
+    "status": "unsettled",
+    "settled_date": null,
+    "note": "",
+    "receipts": [],
+    "created_role": "member",
+    "deleted": false,
+    "created_at": "2026-12-01T20:24:23+09:00",
+    "updated_at": "2026-12-01T20:24:23+09:00"
   }
 ]
