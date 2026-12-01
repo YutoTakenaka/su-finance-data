@@ -2117,5 +2117,22 @@
     "deleted": false,
     "created_at": "2026-12-01T20:25:37+09:00",
     "updated_at": "2026-12-01T20:25:37+09:00"
+  },
+  {
+    "id": "exp_20261128_004",
+    "date": "2026-11-28",
+    "month": "2026/11",
+    "event": "11月修学旅行",
+    "payer": "やなぎ",
+    "description": "食材、ドリンク",
+    "amount": 59108,
+    "status": "unsettled",
+    "settled_date": null,
+    "note": "",
+    "receipts": [],
+    "created_role": "member",
+    "deleted": false,
+    "created_at": "2026-12-02T07:26:06+09:00",
+    "updated_at": "2026-12-02T07:26:06+09:00"
   }
 ]
