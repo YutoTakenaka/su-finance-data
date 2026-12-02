@@ -2286,10 +2286,18 @@
     "status": "unsettled",
     "settled_date": null,
     "note": "",
-    "receipts": [],
+    "receipts": [
+      {
+        "name": "1796255061164_ed5a18.pdf",
+        "original": "サプライズユニバーシティ御中_施設利用料_請求書_INV-0000000096.pdf",
+        "content_type": "application/pdf",
+        "size": 94520,
+        "uploaded_at": "2026-12-03T08:44:21+09:00"
+      }
+    ],
     "created_role": "member",
     "deleted": false,
     "created_at": "2026-12-03T08:41:22+09:00",
-    "updated_at": "2026-12-03T08:41:22+09:00"
+    "updated_at": "2026-12-03T08:44:21+09:00"
   }
 ]
