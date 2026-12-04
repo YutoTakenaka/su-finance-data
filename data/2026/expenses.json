@@ -2336,11 +2336,19 @@
     "status": "unsettled",
     "settled_date": null,
     "note": "",
-    "receipts": [],
+    "receipts": [
+      {
+        "name": "1796385424466_2be2a2.jpg",
+        "original": "17963854130008691744231385958400.jpg",
+        "content_type": "image/jpeg",
+        "size": 2169277,
+        "uploaded_at": "2026-12-04T20:57:04+09:00"
+      }
+    ],
     "created_role": "member",
     "deleted": false,
     "created_at": "2026-12-04T20:40:47+09:00",
-    "updated_at": "2026-12-04T20:56:40+09:00"
+    "updated_at": "2026-12-04T20:57:04+09:00"
   },
   {
     "id": "exp_20261130_003",
