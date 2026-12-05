@@ -2425,5 +2425,22 @@
     "deleted": false,
     "created_at": "2026-12-06T06:08:27+09:00",
     "updated_at": "2026-12-06T06:08:27+09:00"
+  },
+  {
+    "id": "exp_20261127_005",
+    "date": "2026-11-27",
+    "month": "2026/11",
+    "event": "11月修学旅行",
+    "payer": "森田慶",
+    "description": "MVPのお花",
+    "amount": 6600,
+    "status": "unsettled",
+    "settled_date": null,
+    "note": "",
+    "receipts": [],
+    "created_role": "member",
+    "deleted": false,
+    "created_at": "2026-12-06T06:59:33+09:00",
+    "updated_at": "2026-12-06T06:59:33+09:00"
   }
 ]
