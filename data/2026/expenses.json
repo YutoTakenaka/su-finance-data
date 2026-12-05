@@ -2476,5 +2476,22 @@
     "deleted": false,
     "created_at": "2026-12-06T07:03:28+09:00",
     "updated_at": "2026-12-06T07:03:28+09:00"
+  },
+  {
+    "id": "exp_20261206_001",
+    "date": "2026-12-06",
+    "month": "2026/12",
+    "event": "11月修学旅行",
+    "payer": "TK",
+    "description": "食費",
+    "amount": 2442,
+    "status": "unsettled",
+    "settled_date": null,
+    "note": "",
+    "receipts": [],
+    "created_role": "member",
+    "deleted": false,
+    "created_at": "2026-12-06T07:08:09+09:00",
+    "updated_at": "2026-12-06T07:08:09+09:00"
   }
 ]
