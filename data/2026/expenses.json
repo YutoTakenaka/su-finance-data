@@ -2431,7 +2431,7 @@
     "date": "2026-11-27",
     "month": "2026/11",
     "event": "11月修学旅行",
-    "payer": "森田慶",
+    "payer": "けい",
     "description": "MVPのお花",
     "amount": 6600,
     "status": "unsettled",
@@ -2441,7 +2441,7 @@
     "created_role": "member",
     "deleted": false,
     "created_at": "2026-12-06T06:59:33+09:00",
-    "updated_at": "2026-12-06T06:59:33+09:00"
+    "updated_at": "2026-12-06T07:00:53+09:00"
   },
   {
     "id": "exp_20261126_002",
