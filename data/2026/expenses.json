@@ -2459,5 +2459,22 @@
     "deleted": false,
     "created_at": "2026-12-06T07:00:42+09:00",
     "updated_at": "2026-12-06T07:00:42+09:00"
+  },
+  {
+    "id": "exp_20261127_006",
+    "date": "2026-11-27",
+    "month": "2026/11",
+    "event": "11月修学旅行",
+    "payer": "けい",
+    "description": "軍手（綱引き用）",
+    "amount": 1975,
+    "status": "unsettled",
+    "settled_date": null,
+    "note": "",
+    "receipts": [],
+    "created_role": "member",
+    "deleted": false,
+    "created_at": "2026-12-06T07:03:28+09:00",
+    "updated_at": "2026-12-06T07:03:28+09:00"
   }
 ]
