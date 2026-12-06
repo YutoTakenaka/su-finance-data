@@ -2488,11 +2488,19 @@
     "status": "unsettled",
     "settled_date": null,
     "note": "",
-    "receipts": [],
+    "receipts": [
+      {
+        "name": "1796533355014_83bba1.jpeg",
+        "original": "IMG_0078.jpeg",
+        "content_type": "image/jpeg",
+        "size": 4520855,
+        "uploaded_at": "2026-12-06T14:02:35+09:00"
+      }
+    ],
     "created_role": "member",
     "deleted": false,
     "created_at": "2026-12-06T07:08:09+09:00",
-    "updated_at": "2026-12-06T07:08:09+09:00"
+    "updated_at": "2026-12-06T14:02:35+09:00"
   },
   {
     "id": "exp_20261129_001",
