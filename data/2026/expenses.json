@@ -2493,5 +2493,22 @@
     "deleted": false,
     "created_at": "2026-12-06T07:08:09+09:00",
     "updated_at": "2026-12-06T07:08:09+09:00"
+  },
+  {
+    "id": "exp_20261129_001",
+    "date": "2026-11-29",
+    "month": "2026/11",
+    "event": "11月修学旅行",
+    "payer": "はやてまるGT",
+    "description": "高速代",
+    "amount": 1260,
+    "status": "unsettled",
+    "settled_date": null,
+    "note": "",
+    "receipts": [],
+    "created_role": "member",
+    "deleted": false,
+    "created_at": "2026-12-06T12:24:57+09:00",
+    "updated_at": "2026-12-06T12:24:57+09:00"
   }
 ]
