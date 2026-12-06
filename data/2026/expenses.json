@@ -2510,5 +2510,22 @@
     "deleted": false,
     "created_at": "2026-12-06T12:24:57+09:00",
     "updated_at": "2026-12-06T12:24:57+09:00"
+  },
+  {
+    "id": "exp_20261127_007",
+    "date": "2026-11-27",
+    "month": "2026/11",
+    "event": "11月修学旅行",
+    "payer": "TK",
+    "description": "修学旅行 前夜祭",
+    "amount": 5204,
+    "status": "unsettled",
+    "settled_date": null,
+    "note": "",
+    "receipts": [],
+    "created_role": "admin",
+    "deleted": false,
+    "created_at": "2026-12-06T12:33:23+09:00",
+    "updated_at": "2026-12-06T12:33:23+09:00"
   }
 ]
