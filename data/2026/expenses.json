@@ -2560,5 +2560,22 @@
     "deleted": false,
     "created_at": "2026-12-06T18:14:57+09:00",
     "updated_at": "2026-12-06T18:14:57+09:00"
+  },
+  {
+    "id": "exp_20261128_005",
+    "date": "2026-11-28",
+    "month": "2026/11",
+    "event": "11月修学旅行",
+    "payer": "いたるん",
+    "description": "送迎費用",
+    "amount": 500,
+    "status": "unsettled",
+    "settled_date": null,
+    "note": "送迎2回の予定が1回になったため半額",
+    "receipts": [],
+    "created_role": "member",
+    "deleted": false,
+    "created_at": "2026-12-06T19:54:27+09:00",
+    "updated_at": "2026-12-06T19:54:27+09:00"
   }
 ]
