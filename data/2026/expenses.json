@@ -2543,5 +2543,22 @@
     "deleted": false,
     "created_at": "2026-12-06T12:33:23+09:00",
     "updated_at": "2026-12-06T12:36:53+09:00"
+  },
+  {
+    "id": "exp_20261125_002",
+    "date": "2026-11-25",
+    "month": "2026/11",
+    "event": "11月修学旅行",
+    "payer": "しお",
+    "description": "写真委員腕章",
+    "amount": 1980,
+    "status": "unsettled",
+    "settled_date": null,
+    "note": "",
+    "receipts": [],
+    "created_role": "member",
+    "deleted": false,
+    "created_at": "2026-12-06T18:14:57+09:00",
+    "updated_at": "2026-12-06T18:14:57+09:00"
   }
 ]
