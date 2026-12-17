@@ -2434,14 +2434,14 @@
     "payer": "けい",
     "description": "MVPのお花",
     "amount": 6600,
-    "status": "unsettled",
-    "settled_date": null,
+    "status": "settled",
+    "settled_date": "2026-12-18",
     "note": "",
     "receipts": [],
     "created_role": "member",
     "deleted": false,
     "created_at": "2026-12-06T06:59:33+09:00",
-    "updated_at": "2026-12-06T07:00:53+09:00"
+    "updated_at": "2026-12-18T07:20:00+09:00"
   },
   {
     "id": "exp_20261126_002",
@@ -2468,14 +2468,14 @@
     "payer": "けい",
     "description": "軍手（綱引き用）",
     "amount": 1975,
-    "status": "unsettled",
-    "settled_date": null,
+    "status": "settled",
+    "settled_date": "2026-12-18",
     "note": "",
     "receipts": [],
     "created_role": "member",
     "deleted": false,
     "created_at": "2026-12-06T07:03:28+09:00",
-    "updated_at": "2026-12-06T07:03:28+09:00"
+    "updated_at": "2026-12-18T07:20:01+09:00"
   },
   {
     "id": "exp_20261206_001",
