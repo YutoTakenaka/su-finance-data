@@ -1924,14 +1924,14 @@
     "payer": "あいはら",
     "description": "修学旅行の買い出し（除菌スプレー・サンホイル・プレート）",
     "amount": 1038,
-    "status": "unsettled",
-    "settled_date": null,
+    "status": "settled",
+    "settled_date": "2026-12-18",
     "note": "東武ストア",
     "receipts": [],
     "created_role": "member",
     "deleted": false,
     "created_at": "2026-12-01T09:03:32+09:00",
-    "updated_at": "2026-12-01T09:03:32+09:00"
+    "updated_at": "2026-12-18T07:19:43+09:00"
   },
   {
     "id": "exp_20261127_002",
@@ -2075,14 +2075,14 @@
     "payer": "たに",
     "description": "ビブス",
     "amount": 1780,
-    "status": "unsettled",
-    "settled_date": null,
+    "status": "settled",
+    "settled_date": "2026-12-18",
     "note": "",
     "receipts": [],
     "created_role": "member",
     "deleted": false,
     "created_at": "2026-12-01T20:23:36+09:00",
-    "updated_at": "2026-12-01T20:23:36+09:00"
+    "updated_at": "2026-12-18T07:19:42+09:00"
   },
   {
     "id": "exp_20261128_003",
