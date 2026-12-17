@@ -2249,14 +2249,14 @@
     "payer": "はやてまるGT",
     "description": "タイムズカー",
     "amount": 29170,
-    "status": "unsettled",
-    "settled_date": null,
+    "status": "settled",
+    "settled_date": "2026-12-18",
     "note": "",
     "receipts": [],
     "created_role": "member",
     "deleted": false,
     "created_at": "2026-12-03T08:00:23+09:00",
-    "updated_at": "2026-12-03T08:00:23+09:00"
+    "updated_at": "2026-12-18T07:20:14+09:00"
   },
   {
     "id": "exp_20261106_001",
@@ -2358,8 +2358,8 @@
     "payer": "なみちゃん",
     "description": "写ルンです現像代",
     "amount": 3660,
-    "status": "unsettled",
-    "settled_date": null,
+    "status": "settled",
+    "settled_date": "2026-12-18",
     "note": "",
     "receipts": [
       {
@@ -2373,7 +2373,7 @@
     "created_role": "member",
     "deleted": false,
     "created_at": "2026-12-04T20:41:57+09:00",
-    "updated_at": "2026-12-04T20:43:35+09:00"
+    "updated_at": "2026-12-18T07:20:13+09:00"
   },
   {
     "id": "exp_20261203_002",
